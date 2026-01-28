@@ -1,0 +1,18 @@
+{
+    "name": "Garden",
+    "description": "Garden is transforming Bitcoin interoperability with its next-gen bridge. It is built by the renBTC team using an intents based architecture with trustless settlement, enabling cross-chain Bitcoin swaps in as little as 30 seconds with zero custody risk.\n\nIn its first year, Garden processed over $1 billion in volume—proving the market’s demand for seamless, cost-effective Bitcoin bridging solutions.\n\nNow, Garden is unlocking a new era of interoperability—supporting non-likewise assets, external liquidity, and a wallet-friendly API—to onboard the next wave of partners and users.",
+    "live": true,
+    "categories": ["DeFi::Cross Chain"],
+    "addresses": {
+        "usdc_token": "0x6c8f9d333964328F7AE2f0ea35389730D88f3d29",
+        "usdc_htlc": "0x819Ca7042B3E59F613Dc67179B640c5B99a15c5B",
+        "cbbtc_token": "0x8cB57367532A5A967425Ace0E5eD4554BFE3d341",
+        "cbbtc_htlc": "0x5c9f75F5bbEFB2734034F8C833E79cFB7E9ED518"
+    },
+    "links": {
+        "project": "https://garden.finance/",
+        "twitter": "https://x.com/gardenfi",
+        "github": "https://github.com/gardenfi",
+        "docs": "https://docs.garden.finance/developers/overview"
+    }
+}
